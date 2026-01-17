@@ -1,0 +1,26 @@
+{
+	"name": "weather-predictor",
+	"private": true,
+	"version": "1.0.0",
+	"description": "",
+	"main": "./src/index.ts",
+	"scripts": {
+		"tsc": "tsc",
+		"start": "bun run ./src/index.ts",
+		"dev": "bun --hot ./src/index.ts",
+		"format": "biome format --write ./",
+		"lint": "biome lint ./",
+		"check": "biome format --write ./ && biome lint ./"
+	},
+	"keywords": [],
+	"author": "Enmanuel Bracho",
+	"devDependencies": {
+		"@biomejs/biome": "2.3.11",
+		"@types/bun": "latest",
+		"@types/express": "^5.0.6",
+		"typescript": "^5.9.3"
+	},
+	"dependencies": {
+		"express": "^5.2.1"
+	}
+}
